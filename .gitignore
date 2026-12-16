@@ -1,14 +1,7 @@
-# SASM / NASM build artifacts
-*.exe
-*.o
-*.obj
-*.lst
-*.out
-*.pdb
-*.ilk
-*.map
-
-# OS / Editor temporary files
+out/
+.idea/
+*.iml
+*.class
 .DS_Store
 Thumbs.db
 .vscode/
