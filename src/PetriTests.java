@@ -2,7 +2,7 @@ public class PetriTests {
     private static int passed = 0, failed = 0;
 
     private static void check(String name, boolean condition) {
-        if (condition) { passed++; System.out.println("PASS " + name); }
+        if (condition) { passed++; System.out.println("PASS " + name); } 
         else           { failed++; System.out.println("FAIL " + name); }
     }
 
