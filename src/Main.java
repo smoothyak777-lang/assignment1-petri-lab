@@ -3,7 +3,7 @@ public class Main {
         Microbe invalid = new Microbe("", "E.coli", 500, -3);
         System.out.println("Invalid input -> " + invalid);
 
-        PetriDish dish = new PetriDish("Dish A", 12);
+        PetriDish dish = new PetriDish("Dish A", 12); 
         dish.add(new Microbe("Shyngys", "E.coli", 70, 1.0));
         dish.add(new Microbe("Aigerim", "E.coli", 60, 1.5));
         dish.add(new Microbe("Bakter", "Bacillus", 80, 2.0));
