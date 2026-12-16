@@ -2,7 +2,7 @@
 
 ## 1. What the Program Does
 This Java program simulates a small microbial colony in a Petri dish using two classes: `Microbe` and `PetriDish`. Each microbe stores validated attributes (`name`, `species`, `energy`, `size`, `generation`, `alive`), spends energy based on its size, eats food without integer overflow, divides at energy 80 or above, and dies when energy reaches 0. `PetriDish` keeps microbes in a fixed-size array, moves time forward one tick at a time (running `live()` before `divide()`), and removes dead microbes with `removeDead()` while keeping their order. `Main` shows invalid input handling, division, starvation death, and final stats, while `PetriTests` checks 16 normal, boundary, and invalid cases.
-
+ 
 ## 2. How to Compile and Run
 Requires Java 17 or newer.
 
